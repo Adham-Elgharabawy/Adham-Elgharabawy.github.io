@@ -69,6 +69,9 @@ h3 { font: 600 34px/1.1 'Barlow Condensed', Arial, sans-serif; margin: 0; }
 .specs { display: grid; grid-template-columns: auto 1fr; gap: 4px 20px; margin: 18px 0; padding: 14px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .specs dt { color: var(--graphite); }
 .specs dd { margin: 0; font-weight: 600; }
+.mine ul { margin: 0 0 14px; padding-left: 20px; }
+.mine li { margin-bottom: 4px; }
+.mine p { margin-bottom: 6px; }
 .links { list-style: none; padding: 0; margin: 18px 0 0; display: flex; flex-direction: column; gap: 6px; font-weight: 500; }
 
 .strip { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 8px; }
@@ -151,7 +154,16 @@ footer { margin-top: 96px; }
 <dt>Generator speed</dt><dd>2040 rpm</dd>
 <dt>Model</dt><dd>475 components</dd>
 </dl>
-<p><strong>My part:</strong> assembly constraints and the dynamic simulation.</p>
+<div class="mine">
+<p><strong>My part</strong></p>
+<ul>
+<li>Modelled the runner (buckets, side discs, hub), the housing, lid and tailrace tank, and both pulleys</li>
+<li>Assembled the runner, the housing and tank with the injectors, and the tower frame on the skid</li>
+<li>Generated the V-belt drive and pulley keyways with Design Accelerator</li>
+<li>Built the Dynamic Simulation: joints, runner torque, generator drag and the speed check</li>
+<li>Shared the final top-level assembly</li>
+</ul>
+</div>
 <ul class="links">
 <li><a href="https://github.com/Adham-Elgharabawy/pelton-turbine-cad">Open the repository</a></li>
 <li><a href="https://github.com/Adham-Elgharabawy/pelton-turbine-cad/blob/main/drawings/Pelton_turbine_drawings.pdf">View the drawings (PDF)</a></li>
