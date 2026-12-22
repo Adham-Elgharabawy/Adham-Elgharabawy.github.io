@@ -6,7 +6,7 @@
 <title>Adham Elgharabawy – engineering portfolio</title>
 <meta name="description" content="Engineering portfolio of Adham Elgharabawy, mechatronics engineering student: CAD design, simulation, and machines built and measured.">
 <meta property="og:title" content="Adham Elgharabawy – engineering portfolio">
-<meta property="og:description" content="CAD design, simulation and engineering drawings.">
+<meta property="og:description" content="Mechatronics projects designed, built and measured: a Pelton turbine in CAD, a 3D-printed water wheel, a 3-bit ALU and a C++ app.">
 <meta property="og:image" content="https://adham-elgharabawy.github.io/assets/site_preview.jpg">
 <meta name="theme-color" content="#070B12">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -87,7 +87,8 @@ h3 { font: 600 34px/1.1 'Barlow Condensed', Arial, sans-serif; margin: 0; }
 .strip { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 8px; }
 .strip img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border: 1px solid var(--line); background: var(--deck); }
 .strip figcaption { font-size: 15px; color: var(--graphite); margin-top: 6px; }
-.next { margin-top: 32px; color: var(--graphite); }
+.project + .project { margin-top: 72px; padding-top: 56px; border-top: 1px solid var(--line); }
+.seeking { margin-top: 14px; color: var(--graphite); }
 
 .tools { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
 .tools h3 { font-size: 26px; margin-bottom: 10px; }
@@ -128,7 +129,8 @@ footer { margin-top: 96px; }
 <header class="intro">
 <h1>Adham Elgharabawy</h1>
 <p class="lede">I study mechatronics engineering at Ain Shams University. I model machines in CAD, test them in simulation and build them, from 3D-printed prototypes to full drawing sets.</p>
-<p class="actions"><a href="#projects">See my projects</a><a href="https://github.com/Adham-Elgharabawy">GitHub profile</a></p>
+<p class="actions"><a href="#projects">See my projects</a><a href="assets/Adham_Elgharabawy_CV.pdf">Download my CV (PDF)</a><a href="https://www.linkedin.com/in/adham-elgharabawy-b3122125a">LinkedIn</a><a href="https://github.com/Adham-Elgharabawy">GitHub</a><a href="mailto:adhamwaleid2006@gmail.com">Email me</a></p>
+<p class="seeking">Looking for a summer 2027 internship in mechanical design, mechatronics or electrical work, in Egypt or remote.</p>
 
 <figure class="drawing">
 <svg class="ga" viewBox="-500 -690 1300 850" role="img" aria-labelledby="ga-title">
@@ -161,7 +163,7 @@ footer { margin-top: 96px; }
 <dl class="specs">
 <dt>Head and flow</dt><dd>10 m, 4.85 L/s</dd>
 <dt>Runner speed</dt><dd>535 rpm</dd>
-<dt>Shaft power</dt><dd>≈ 295 W</dd>
+<dt>Shaft power</dt><dd>≈ 295 W (calculated, 62% efficiency assumed)</dd>
 <dt>Generator speed</dt><dd>2040 rpm</dd>
 <dt>Model</dt><dd>475 components</dd>
 </dl>
@@ -196,7 +198,7 @@ footer { margin-top: 96px; }
 <p class="kicker">PROJECT 02 · BUILT AND TESTED</p>
 <h3 id="mini-h">Mini Pelton wheel</h3>
 <p class="meta">MEP 213s Thermal &amp; Fluid Physics, team project, Fall 2026</p>
-<p class="meta">Team (Group 2, Section 3): Yassin Wael Adel (25P0058), Adham Waleid Elgharabawy (25P0427), Seif Eldin Ashraf (25P0224), Hamza Tamer Nazmy (25P0241), Aly Mohamed Abdelhamid (25P0233)</p>
+<p class="meta">Team: Yassin Wael Adel, Adham Waleid Elgharabawy, Seif Eldin Ashraf, Hamza Tamer Nazmy, Aly Mohamed Abdelhamid</p>
 <p>A 3D-printed Pelton turbine test rig. The jet from a 12 V pump spins a 20-cup PETG wheel, which winds a string onto a spool and lifts a bucket of coins off the floor. Designed, printed, built and tested.</p>
 <dl class="specs">
 <dt>Best output</dt><dd>36.7 mW, about 122 rpm</dd>
@@ -224,7 +226,7 @@ footer { margin-top: 96px; }
 <p class="kicker">PROJECT 03 · DESIGNED AND BUILT</p>
 <h3 id="alu-h">3-bit ALU</h3>
 <p class="meta">CSE121 Introduction to Logic Design, team project, Fall 2026</p>
-<p class="meta">Team 8: Adham Waleid Elgharabawy (25P0427), Hamza Tamer Nazmy (25P0241), Aly Mohamed Abdelhamid (25P0233)</p>
+<p class="meta">Team: Adham Waleid Elgharabawy, Hamza Tamer Nazmy, Aly Mohamed Abdelhamid</p>
 <p>A sign-magnitude arithmetic logic unit that adds, subtracts, multiplies, compares and complements two 3-bit numbers. Designed from truth tables and Karnaugh maps, simulated in Logisim and built from 74HC logic chips on four breadboards, with the result on seven-segment displays.</p>
 <dl class="specs">
 <dt>Operations</dt><dd>+, −, ×, compare, NOT</dd>
@@ -253,7 +255,24 @@ footer { margin-top: 96px; }
 </div>
 </article>
 
-<p class="next">More projects are being added.</p>
+<article class="project" aria-labelledby="sis-h">
+<figure class="project-media"><img src="assets/sis_card.jpg" width="1200" height="900" alt="Transcript printed by the Student Information System, using made-up data"></figure>
+<div>
+<p class="kicker">PROJECT 04 · C++ PROGRAMMING</p>
+<h3 id="sis-h">Student Information System</h3>
+<p class="meta">C++ programming course project, 2026</p>
+<p>A console app that manages students, courses and grades, calculates GPA and prints transcripts. It checks every input and saves the data to text files.</p>
+<dl class="specs">
+<dt>Language</dt><dd>C++, standard library only</dd>
+<dt>Capacity</dt><dd>100 students, 50 courses, 500 grades</dd>
+<dt>Storage</dt><dd>text files</dd>
+</dl>
+<ul class="links">
+<li><a href="https://github.com/Adham-Elgharabawy/student-information-system">Open the repository</a></li>
+<li><a href="https://github.com/Adham-Elgharabawy/student-information-system/blob/main/src/sis.cpp">Read the source code</a></li>
+</ul>
+</div>
+</article>
 </section>
 
 <section aria-labelledby="tools-h">
@@ -285,7 +304,7 @@ footer { margin-top: 96px; }
 <div class="titleblock">
 <div><span class="k">Drawn by</span><span class="big">Adham Elgharabawy</span></div>
 <div><span class="k">Institution</span><span class="v">Ain Shams University, Faculty of Engineering</span></div>
-<div><span class="k">GitHub</span><span class="v"><a href="https://github.com/Adham-Elgharabawy">Adham-Elgharabawy</a></span><span class="k" style="margin-top:6px">Updated</span><span class="v">December 2026</span></div>
+<div><span class="k">Contact</span><span class="v"><a href="mailto:adhamwaleid2006@gmail.com">Email</a>, <a href="https://www.linkedin.com/in/adham-elgharabawy-b3122125a">LinkedIn</a>, <a href="https://github.com/Adham-Elgharabawy">GitHub</a></span><span class="k" style="margin-top:6px">Updated</span><span class="v">December 2026</span></div>
 <div><svg width="70" height="32" viewBox="0 0 70 32" role="img" aria-label="First-angle projection symbol"><path d="M4 11 L30 5 L30 27 L4 21 Z M48 16 m-11 0 a11 11 0 1 0 22 0 a11 11 0 1 0 -22 0 M48 16 m-6 0 a6 6 0 1 0 12 0 a6 6 0 1 0 -12 0" fill="none" stroke="#4FE3F2" stroke-width="1.4"/></svg></div>
 </div>
 </footer>
