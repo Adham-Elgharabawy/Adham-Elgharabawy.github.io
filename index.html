@@ -143,7 +143,7 @@ button:disabled { cursor: progress; color: var(--graphite); }
 .rpm small { font-size: 15px; }
 .drawing:not(.live) .rpm { display: none; }
 
-@media (min-width: 861px) { .project-media { position: sticky; top: 72px; } }
+@media (min-width: 861px) { .project-media { align-self: stretch; } .project-media > * { position: sticky; top: 72px; } }
 
 /* ---- try-it benches ---- */
 .bench { grid-column: 1 / -1; border: 1px solid var(--line); background: var(--deck); padding: 26px 28px 28px; min-width: 0; }
